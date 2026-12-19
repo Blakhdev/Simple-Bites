@@ -25,7 +25,7 @@ What did you expect to happen?
 What happened instead?
 
 ## 🖥️ Environment
-- Simpler Bites version:
+- Simple Bites version:
 - Minecraft version:
 - Forge version:
 - Singleplayer or Multiplayer:
@@ -41,4 +41,4 @@ Add screenshots, videos or any other information that might help investigate the
 
 ---
 
-Thank you for helping improve Simpler Bites! ❤️
+Thank you for helping improve Simple Bites! ❤️
