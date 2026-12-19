@@ -31,3 +31,5 @@ Add screenshots, images, links or examples that help explain your idea.
 ---
 
 Thank you for sharing your ideas and helping shape Simpler Bites! ❤️
+
+Please note that not all feature requests can be accepted or implemented. Suggestions are reviewed based on the mod's design direction and development priorities.
